@@ -1,0 +1,13 @@
+# Data files (too large / not to be shared)
+data/*.csv
+data/*.xlsx
+data/*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# OS
+.DS_Store
